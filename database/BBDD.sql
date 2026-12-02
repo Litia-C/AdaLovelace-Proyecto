@@ -6,7 +6,7 @@ create table if not exists media (
 	id int auto_increment,
 	title varchar(30) not null,
 	synopsis text(),
-	year YEAR not null,
+	date_year YEAR not null,
 	poster text(),
 	id_saga int,
 	is_saga bit,
@@ -71,18 +71,148 @@ create table if not exists media_genre (
         on update cascade on delete restrict
 );
 
-create table if not exists post (
-	id_post int,
+create table if not exists bpost (
+	id_bpost int,
+    creation_date DATETIME,
 	text_content LONGTEXT,
     img MEDIUMTEXT,
-    id_creator
-	
-	constraint pk_post 
-        primary key(id_post),
-	constraint fk_post_user 
+    id_creator int,
+    id_blog int,
+    id_parent_post int;
+
+	constraint pk_bpost 
+        primary key(id_bpost),
+	constraint fk_bpost_user 
         foreign key(id_creator) 
         references User(id_name) 
+        on update cascade on delete restrict,
+    constraint fk_bpost_blog_post
+        foreign key(id_blog)
+        references blog_post(id_blog)
+        on update cascade on delete restrict,
+    constraint fk_bpost_blog_post
+        foreign key(id_parent_post)
+        references bpost(id_bpost)
         on update cascade on delete restrict
 );
+
+create table if not exists blog_post (
+	id_post int,
+    id_blog int,
+	
+	constraint pk_blog_post 
+        primary key(id_blog, id_post),
+	constraint fk_blog_post_post 
+        foreign key(id_post) 
+        references post(id) 
+        on update cascade on delete restrict
+    constraint fk_blog_post_blog 
+        foreign key(id_blog) 
+        references blog(id) 
+        on update cascade on delete restrict
+);
+
+create table if not exists blog_post (
+	id_post int,
+    id_blog int,
+	
+	constraint pk_blog_post 
+        primary key(id_blog, id_post),
+	constraint fk_blog_post_post 
+        foreign key(id_post) 
+        references post(id) 
+        on update cascade on delete restrict
+    constraint fk_blog_post_blog 
+        foreign key(id_blog) 
+        references blog(id) 
+        on update cascade on delete restrict
+);
+
+create table if not exists blog (
+    id int,
+    name VARCHAR(80),
+    id_creator int,
+    id_deleter int,
+
+    constraint pk_blog
+        primary key(id),
+    constraint fk_blog_user
+        foreign key(id_creator)
+        references user(id_name)
+);
+create table if not exists user (
+    id_name VARCHAR(30),
+    pwd varchar(1000),
+    pfp varchar(50),
+    email varchar(200)
+);
+create table if not exists forum(
+    id int,
+    id_media int,
+    name VARCHAR(80),
+    description MEDIUMTEXT,
+    id_creator int,
+
+    constraint pk_forum
+        primary key(id),
+    constraint fk_forum_user
+        foreign key(id_creator)
+        references user(id_name)
+);
+create table if not exists fpost (
+	id_fpost int,
+    creation_date DATETIME,
+	text_content LONGTEXT,
+    img MEDIUMTEXT,
+    id_creator int,
+    id_forum int,
+    id_parent_post int,
+
+	constraint pk_fpost 
+        primary key(id_fpost),
+	constraint fk_fpost_user 
+        foreign key(id_creator) 
+        references User(id_name) 
+        on update cascade on delete restrict,
+    constraint fk_fpost_forum
+        foreign key(id_forum)
+        references forum(id)
+        on update cascade on delete restrict,
+    constraint fk_fpost_fpost
+        foreign key(id_parent_post)
+        references fpost(id_fpost)
+        on update cascade on delete restrict
+);
+
+create table if not exists review (
+    id_user VARCHAR(20),
+    id_media int,
+    num_stars int,
+
+    constraint pk_review
+        primary key(id_user, id_media),
+    constraint fk_review_user
+        foreign key id_user
+        references user(id_name)
+        on update cascade on delete restrict,
+    constraint fk_review_media
+        foreign key id_media
+        references media(id)
+        on update cascade on delete restrict
+);
+
+create table if not exists review_comment (
+    id_review_comment int,
+    id_author VARCHAR(30),
+    id_parent_review int,
+    content LONGTEXT,
+
+    constraint pk_review_comment
+        primary key(id_review_comment),
+    constraint fk_review_comment_user
+        foreign key
+    
+);
+
 
 
