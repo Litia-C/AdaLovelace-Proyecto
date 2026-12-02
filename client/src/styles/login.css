@@ -16,9 +16,26 @@ body {
     align-items: center;
 }
 
+/* Pequeños ajustes del header y main*/
+
+/*Formatear el texto del header*/
 header {
-    text-align: center;
+    /* Tamaño del contenedor */
+    width: 400px;
+    /* Texto */
+    text-align: start;
+    
 }
+
+header > p {
+    /* Separación */
+    padding-top: 0.5em;
+    padding-bottom: 3em;
+
+    /* Texto */
+    font-size: var(--small-text);
+}
+
 main {
     width: 400px;
 }
