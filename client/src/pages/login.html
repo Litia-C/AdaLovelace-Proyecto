@@ -2,19 +2,24 @@
 <html>
 <head>
     <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../styles/reset.css"/>
+    <link rel="stylesheet" href="../styles/styles.css"/>
+    <link rel="stylesheet" href="../styles/login.css"/>
     <title>Login</title>
 </head>
 <body>
+    <section class="bloque-centrado">
     <form id="login-form">
-        <div>
-            <label for="email-input">Email:</label>
-            <input id="email-input" name="email" type="email" required placeholder="Introduce tu correo"/>
+        <div class="form-item">
+            <label for="email-input">Correo Electrónico</label>
+            <input id="email-input" name="email" type="email" required placeholder="Escribe tu correo"/>
         </div>
-        <div>
-            <label for="password-input">Contraseña:</label>
-            <input id="password-input" name="password" type="password" required placeholder="Introduce tu contraseña"/>
+        <div class="form-item">
+            <label for="password-input">Contraseña</label>
+            <input id="password-input" name="password" type="password" required placeholder="Escribe tu contraseña"/>
         </div>
         <button type="submit">Iniciar Sesión</button>
     </form>
+    </section>
 </body>
 </html>

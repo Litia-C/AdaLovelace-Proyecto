@@ -1,0 +1,45 @@
+/* Ajustes del form */
+
+/* Body que ocupa toda la pantalla para centrar el login */
+body {
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor del form */
+.bloque-centrado {
+    max-width: 320px;
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+/* Formulario */
+#login-form {
+    padding: 1.5em;
+}
+
+/* Campos del form */
+
+.form-item {
+    display: flex;
+    flex-direction: column;
+    -ms-flex-align: start;
+    padding: 0.8em;
+}
+.form-item > label {
+    padding-bottom: 0.5em;
+
+    /* Texto */
+    text-align: start;
+    font-weight: bold;
+}
+.form-item > input {
+    border: 2px solid gray;
+    border-radius: 0.5em;
+    padding: 0.5em;
+}
