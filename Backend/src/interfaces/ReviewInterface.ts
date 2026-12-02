@@ -1,0 +1,3 @@
+interface ReviewInterface {
+    rating: number;
+}
