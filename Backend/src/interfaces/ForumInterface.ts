@@ -1,4 +1,5 @@
-interface ForumInterface {
+import { UserInterface } from './UserInterface';
+export interface ForumInterface {
     id: string;
     forumName: string;
     desc: string;

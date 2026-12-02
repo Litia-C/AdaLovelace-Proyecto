@@ -1,3 +1,3 @@
-interface ReviewInterface {
+export interface ReviewInterface {
     rating: number;
 }

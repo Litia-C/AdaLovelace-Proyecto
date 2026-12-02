@@ -1,4 +1,4 @@
-enum genre {
+export enum genre {
   Action,
   Comedy,
   Romance,
