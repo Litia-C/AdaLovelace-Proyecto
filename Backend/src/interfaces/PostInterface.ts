@@ -2,7 +2,8 @@ interface PostInterface {
     id: string;
     attachments: Array<string>;
     text: string;
-    author: string;
+    author: UserInterface;
     date: Date;
-    tags: Array<string>
+    tags: Array<string>;
+    media: MediaInterface;
 }

@@ -2,6 +2,6 @@ interface MediaInterface {
   name: string;
   synopsis: string;
   genre: Array<genre>;
-  saga: string;
+  saga: SagaInterface;
   reviews: Array<string>;
 }

@@ -1,6 +1,6 @@
 interface BlogInterface {
   idName: string; 
   blogName: string;
-  creator: string;
+  creator: UserInterface;
   settings: string;
 }

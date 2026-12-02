@@ -3,6 +3,6 @@ interface ForumInterface {
     forumName: string;
     desc: string;
     posts: Array<string>;
-    members: Array<string>;
+    members: Array<UserInterface>;
     media: string;
 }
