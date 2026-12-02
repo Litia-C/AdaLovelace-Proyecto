@@ -49,4 +49,8 @@ create table if not exists media_genre (
 	primary key(id_genre, id_media),
 	foreign key(id_genre) references genre(id_genre) on update cascade on delete restrict,
 	foreign key(id_media) references media(id) on update cascade on delete restrict
+<<<<<<< HEAD
 );
+=======
+);
+>>>>>>> 94cb4aaf3522d34ab0d32cbdc5547a583683d764
