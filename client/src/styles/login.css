@@ -15,7 +15,7 @@ body {
     max-width: 320px;
     width: 100%;
     border: 2px solid black;
-    border-radius: 15px;
+    border-radius: var(--radius);
 }
 
 /* Formulario */
@@ -32,6 +32,7 @@ body {
     padding: 0.8em;
 }
 .form-item > label {
+    /* Sepración con el input */
     padding-bottom: 0.5em;
 
     /* Texto */
@@ -39,7 +40,10 @@ body {
     font-weight: bold;
 }
 .form-item > input {
-    border: 2px solid gray;
-    border-radius: 0.5em;
+    /* Modificación del borde del input */
+    border: 2px solid var(--primary-color);
+    border-radius: var(--radius);
+
+    /* Espacio por dentro del input*/
     padding: 0.5em;
 }

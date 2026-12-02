@@ -7,6 +7,9 @@
     font-style: normal;
 
     /* Valores de color utilizados */
+    --primary-color: #261B3B;
 
+    /* Valores numéricos */
+    --radius: 16px;
 
 }
