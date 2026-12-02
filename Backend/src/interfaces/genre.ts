@@ -1,4 +1,4 @@
-enum Genre {
+enum genre {
   Action,
   Comedy,
   Romance,
