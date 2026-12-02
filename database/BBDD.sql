@@ -13,44 +13,76 @@ create table if not exists media (
 	saga_name varchar(30) not null,
 	synopsis_saga text(),
 	
-	primary key(id),
-	foreign key(id_saga) references media(id) ON UPDATE CASCADE ON DELETE RESTRICT
+	constraint pk_media 
+        primary key(id),
+	constraint fk_media_saga
+        foreign key(id_saga) 
+        references media(id) 
+        ON UPDATE CASCADE ON DELETE RESTRICT
 );
 
-create table if not exists serie (
+create table if not exists series (
 	id_media int,
 	status enum(),
 	num_episodes int unsigned,
 	num_seasons int unsigned,
 	
-	primary key(id_media),
-	foreign key(id_media) references media(id) on update cascade on delete restrict
+	constraint pk_series 
+        primary key(id_media),
+	constraint fk_series_media
+        foreign key(id_media) 
+        references media(id) 
+        on update cascade on delete restrict
 );
 
 create table if not exists movie (
 	id_media int,
 	duration int unsigned,
 	
-	primary key(id_media),
-	foreign key(id_media) references media(id) on update cascade on delete restrict
+	constraint pk_movie 
+        primary key(id_media),
+	constraint fk_movie_media
+        foreign key(id_media) 
+        references media(id) 
+        on update cascade on delete restrict
 );
 
 create table if not exists genre (
 	id_gemre int auto_increment,
 	name_genre varchar(20),
 	
-	primary key(id_genre)
+	constraint pk_genre 
+        primary key(id_genre)
 );
 
 create table if not exists media_genre (
 	id_genre int,
 	id_media int,
 	
-	primary key(id_genre, id_media),
-	foreign key(id_genre) references genre(id_genre) on update cascade on delete restrict,
-	foreign key(id_media) references media(id) on update cascade on delete restrict
-<<<<<<< HEAD
+	constraint pk_media_genre
+        primary key(id_genre, id_media),
+	constraint fk_media_genre_genre 
+        foreign key(id_genre) 
+        references genre(id_genre) 
+        on update cascade on delete restrict,
+	constraint fk_media_genre_media
+        foreign key(id_media) 
+        references media(id) 
+        on update cascade on delete restrict
 );
-=======
+
+create table if not exists post (
+	id_post int,
+	text_content LONGTEXT,
+    img MEDIUMTEXT,
+    id_creator
+	
+	constraint pk_post 
+        primary key(id_post),
+	constraint fk_post_user 
+        foreign key(id_creator) 
+        references User(id_name) 
+        on update cascade on delete restrict
 );
->>>>>>> 94cb4aaf3522d34ab0d32cbdc5547a583683d764
+
+
