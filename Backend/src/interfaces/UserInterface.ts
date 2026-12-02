@@ -1,4 +1,4 @@
-interface UserInterface {
+export interface UserInterface {
   idname: String;
   displayName: String;
   password: String;
