@@ -142,9 +142,13 @@ create table if not exists blog (
 );
 create table if not exists user (
     id_name VARCHAR(30),
+    username VARCHAR(50),
     pwd varchar(1000),
     pfp varchar(50),
-    email varchar(200)
+    email varchar(200),
+
+    constraint pk_user
+        primary key(id_name)
 );
 create table if not exists forum(
     id int,
@@ -196,7 +200,7 @@ create table if not exists review (
         references user(id_name)
         on update cascade on delete restrict,
     constraint fk_review_media
-        foreign key id_media
+        foreign key(id_media)
         references media(id)
         on update cascade on delete restrict
 );
@@ -210,8 +214,13 @@ create table if not exists review_comment (
     constraint pk_review_comment
         primary key(id_review_comment),
     constraint fk_review_comment_user
-        foreign key
-    
+        foreign key(id_author)
+        references user(id_name)
+        on update cascade on delete restrict,
+    constraint fk_review_comment_parent_review,
+        foreign key(id_parent_review)
+        references review(id_user, id_media)
+        on update cascade on delete restrict
 );
 
 
