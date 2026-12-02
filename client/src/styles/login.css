@@ -12,7 +12,7 @@ body {
 
 /* Contenedor del form */
 .bloque-centrado {
-    max-width: 320px;
+    max-width: 450px;
     width: 100%;
     border: 2px solid black;
     border-radius: var(--radius);
@@ -20,7 +20,7 @@ body {
 
 /* Formulario */
 #login-form {
-    padding: 1.5em;
+    padding: 2em;
 }
 
 /* Campos del form */
@@ -37,6 +37,7 @@ body {
 
     /* Texto */
     text-align: start;
+    font-size: var(--small-text);
     font-weight: bold;
 }
 .form-item > input {
@@ -45,5 +46,10 @@ body {
     border-radius: var(--radius);
 
     /* Espacio por dentro del input*/
+    width: 100%;
     padding: 0.5em;
+
+    /* Texto */
+    text-align: start;
+    font-size: var(--small-text);
 }

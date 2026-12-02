@@ -1,3 +1,5 @@
+/* Créditos a Josh Comeau por su estructura de reset.css */
+
 /* 1. Use a more-intuitive box-sizing model */
 *, *::before, *::after {
   box-sizing: border-box;
