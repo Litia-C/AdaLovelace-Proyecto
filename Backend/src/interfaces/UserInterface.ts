@@ -1,4 +1,4 @@
-interface User {
+interface UserInterface {
   idname: String;
   displayName: String;
   password: String;
