@@ -1,5 +1,6 @@
 import cors from 'cors';
 import express from 'express';
+import { baseRouter } from './routes/base.routes';
 
 /**
  * Express application.
@@ -21,3 +22,5 @@ app.get('/health', (_req, res) => {
     service: 'adalovelace-backend',
   });
 });
+
+app.use('/api/v1', baseRouter);
