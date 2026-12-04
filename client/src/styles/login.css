@@ -203,3 +203,165 @@ main {
 .form-item > #input-button:hover, .oauth-link:hover {
     background-color: var(--hover-color);
 }
+
+@media only screen and (max-width: 1000px) {
+
+/* Pequeños ajustes del header y main*/
+
+/*Formatear el texto del header*/
+header {
+    /* Tamaño del contenedor */
+    width: 800px;
+}
+header > h1 {
+    /*Texto*/
+    font-size: 6rem;
+}
+header > p {
+    /* Texto */
+    font-size: 2rem;
+}
+
+main {
+    width: 800px;
+}
+/* Contenedor del form */
+.bloque-centrado {
+    /* Tamaño */
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Formulario */
+#login-form {
+    /* Margen Interno*/
+    padding: 2.5em;
+}
+
+/* Campos del form */
+
+.form-item {
+    display: flex;
+    flex-direction: column;
+    -ms-flex-align: start;
+    padding: 2em;
+}
+.form-item > label {
+    /* Sepración con el input */
+    padding-bottom: 0.5em;
+
+    /* Texto */
+    font-size: 2em;
+}
+.form-item > input {
+    /* Modificación del borde del input */
+    border: 4px solid var(--medium-light-color);
+
+    /* Espacio por dentro del input*/
+    width: 100%;
+    padding: 1em;
+
+    /* Texto */
+    font-size: 30px;
+
+    /* Fondo */
+    background-color: var(--dark-color);
+}
+/* Botton de iniciar sesión */
+.form-item > #input-button {
+
+    /* Modificación del reborde */
+    border: 2px solid var(--primary-color);
+    border-radius: var(--radius);
+
+    /* Tamaño del contenedor */
+    padding: 0.8em;
+
+    /* Color del contenedor */
+    background-color: var(--secondary-color);
+
+    /* Texto */
+    color: var(--light-color);
+    text-align: start;
+    text-decoration: underline;
+    font-size: var(--small-text);
+    font-weight: bold;
+
+    /* Fondo */
+    background-color: var(--dark-color);
+}
+
+/* Botón de registro */
+.form-item > #register-button {
+    /* Modificación del contenedor */
+    padding-bottom: 0.5em;
+
+    /* Modificación del reborde */
+    border-bottom: 3px solid var(--dark-color);
+    
+    
+    /*Texto*/
+    color: var(--medium-light-color);
+    text-align: start;
+    text-decoration: none;
+    font-size: var(--small-text);
+    font-weight: bold;
+}
+
+/* Texto para la conexión con otras aplicaciones */
+#Oauth-tittle {
+    /*Texto*/
+    color: var(--medium-light-color);
+    text-align: start;
+    font-size: var(--caption-text);
+    font-weight: bold;
+} 
+
+/* Campos de registro externo */
+.oauth-link {
+    /* Modificación del borde del input */
+    border: 2px solid var(--dark-color);
+    border-radius: var(--radius);
+
+    /* Espacio por dentro del input*/
+    width: 100%;
+    padding: 1em;
+    margin-top: 0.8em;
+
+    /* Texto */
+    text-align: start;
+    font-size: var(--small-text);
+
+    /* Fondo */
+    background-color: var(--dark-color);
+}
+.oauth-link > a {
+    /* Display */
+    display: flex;
+    flex-direction: row;
+
+    
+    /* Texto */
+    color: var(--light-color);
+    text-align: start;
+    font-size: var(--small-text);
+}
+.oauth-link > a > img {
+    /* Posición */
+    position: relative;
+    display: inline-block;
+    /* Tamaño imagen */
+    width: var(--small-img);
+
+    /* Separación */
+    margin-left: 0.5em;
+    margin-right: 4em;
+
+    /* Color */
+    filter: invert();
+}
+
+.form-item > #input-button:hover, .oauth-link:hover {
+    background-color: var(--hover-color);
+}
+}

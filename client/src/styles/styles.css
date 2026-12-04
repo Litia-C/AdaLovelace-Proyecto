@@ -27,6 +27,8 @@
 
 
     /* Valores numéricos */
+
+    /* DESKTOP VALUES */
     /* Tamaños de texto por defecto*/
     --body-text: 16px;
     --small-text: 14px;
@@ -34,6 +36,12 @@
     
     /* Tamaños imágenes */
     --small-img: 20px;
+
+    /* MOBILE VALUES */
+    --mobile-body-text: 16px;
+    --mobile-small-text: 14px;
+    --mobile-caption-text: 12px;
+
 
     /* Proporción radio reborde*/
     --radius: 16px;
