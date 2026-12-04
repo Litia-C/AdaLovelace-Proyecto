@@ -8,7 +8,10 @@
     font-style: normal;
 
     /* Valores de color utilizados */
-    --dark-color: #261B3B;
+        /* Neutros */
+        --dark-color: #261B3B;
+        --medium-light-color: #aca4b4;
+        --light-color: #FAFAFA;
 
     --primary-color: #3F2D5A;
     --secondary-color:#F4EFE9;
