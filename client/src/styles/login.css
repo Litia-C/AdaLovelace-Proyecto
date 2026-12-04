@@ -84,9 +84,11 @@ main {
     text-align: start;
     font-size: var(--small-text);
 }
+/* Botton de iniciar sesión */
 .form-item > #input-button {
 
     /* Modificación del reborde */
+    border: 2px solid var(--secondary-color);
     border-radius: var(--radius);
 
     /* Tamaño del contenedor */
@@ -100,4 +102,62 @@ main {
     text-decoration: underline;
     font-size: var(--small-text);
     font-weight: bold;
+}
+
+/* Botón de registro */
+.form-item > #register-button {
+    /* Modificación del reborde */
+    border-bottom: 1px solid var(--primary-color);
+    
+    
+    /*Texto*/
+    color: gray;
+    text-align: start;
+    text-decoration: none;
+    font-size: var(--small-text);
+    font-weight: bold;
+}
+
+/* Texto para la conexión con otras aplicaciones */
+#Oauth-tittle {
+    /*Texto*/
+    color: gray;
+    text-align: start;
+    font-size: var(--caption-text);
+    font-weight: bold;
+} 
+
+/* Campos de registro externo */
+.oauth-link {
+    /* Modificación del borde del input */
+    border: 2px solid var(--primary-color);
+    border-radius: var(--radius);
+
+    /* Espacio por dentro del input*/
+    width: 100%;
+    padding: 1em;
+    margin-top: 0.8em;
+
+    /* Texto */
+    text-align: start;
+    font-size: var(--small-text);
+}
+.oauth-link > a {
+    /* Display */
+    display: flex;
+    flex-direction: row;
+
+    
+    /* Texto */
+    color: var(--primary-color);
+    text-align: start;
+    font-size: var(--small-text);
+}
+.oauth-link > a > img {
+    /* Tamaño imagen */
+    width: var(--small-img);
+
+    /* Separación */
+    margin-left: 0.5em;
+    margin-right: 4em;
 }

@@ -1,4 +1,5 @@
 /* Valores generales que utilizar para toda la páginas*/
+
 :root {
     /* Valor por defecto de la fuente */
     font-family: "Arimo", sans-serif;
@@ -18,7 +19,7 @@
     --delete-color: #C94A4A;
     --saved-color: #5DAA68;
 
-    --disables-color: #D8D3CE;
+    --disabled-color: #D8D3CE;
     --view-all: #F4EFE9;
 
 
@@ -27,11 +28,18 @@
     --body-text: 16px;
     --small-text: 14px;
     --caption-text: 12px;
+    
+    /* Tamaños imágenes */
+    --small-img: 20px;
+
+    /* Proporción radio reborde*/
     --radius: 16px;
+
 
 }
 
 /* Valores por defecto */
+
 h1 {
     font-size: 32px;
 }
