@@ -251,7 +251,7 @@ main {
     padding-bottom: 0.5em;
 
     /* Texto */
-    font-size: 2em;
+    font-size: var(--mobile-small-text);
 }
 .form-item > input {
     /* Modificación del borde del input */
@@ -284,7 +284,7 @@ main {
     color: var(--light-color);
     text-align: start;
     text-decoration: underline;
-    font-size: var(--small-text);
+    font-size: var(--mobile-small-text);
     font-weight: bold;
 
     /* Fondo */
@@ -304,7 +304,7 @@ main {
     color: var(--medium-light-color);
     text-align: start;
     text-decoration: none;
-    font-size: var(--small-text);
+    font-size: var(--mobile-small-text);
     font-weight: bold;
 }
 
@@ -313,7 +313,7 @@ main {
     /*Texto*/
     color: var(--medium-light-color);
     text-align: start;
-    font-size: var(--caption-text);
+    font-size: var(--mobile-caption-text);
     font-weight: bold;
 } 
 
@@ -330,7 +330,8 @@ main {
 
     /* Texto */
     text-align: start;
-    font-size: var(--small-text);
+    font-size: var(--mobile-small-text);
+    align-content: space-around;
 
     /* Fondo */
     background-color: var(--dark-color);
@@ -340,18 +341,15 @@ main {
     display: flex;
     flex-direction: row;
 
+
     
     /* Texto */
     color: var(--light-color);
     text-align: start;
-    font-size: var(--small-text);
+    font-size: 0.8em;
 }
 .oauth-link > a > img {
-    /* Posición */
-    position: relative;
-    display: inline-block;
-    /* Tamaño imagen */
-    width: var(--small-img);
+    width: 40px;
 
     /* Separación */
     margin-left: 0.5em;

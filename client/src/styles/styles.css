@@ -39,8 +39,8 @@
 
     /* MOBILE VALUES */
     --mobile-body-text: 16px;
-    --mobile-small-text: 14px;
-    --mobile-caption-text: 12px;
+    --mobile-small-text: 2em;
+    --mobile-caption-text: 1.8em;
 
 
     /* Proporción radio reborde*/
