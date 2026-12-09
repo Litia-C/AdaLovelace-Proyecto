@@ -16,6 +16,8 @@ node_modules/
 dist/
 dist-ssr
 *.local
+.pnpm-store/
+.pnpm/
 
 # Carpeta de configuración de VS Code: se ignora todo salvo los ajustes compartidos
 .vscode/*
@@ -28,3 +30,4 @@ dist-ssr
 .env.*
 !.env.example
 !.env.test.example
+.env.local
