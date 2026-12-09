@@ -1,9 +1,9 @@
-import { app } from './app.js';
+import { app } from './app';
+import { PORT } from './config/config';
 
-const port = Number.parseInt(process.env.PORT ?? '3000', 10);
 
-const server = app.listen(port, () => {
-  console.log(`API listening on http://localhost:${port}`);
+const server = app.listen(PORT, () => {
+  console.log(`API listening on http://localhost:${PORT}`);
 });
 
 const shutdown = (signal: string) => {
